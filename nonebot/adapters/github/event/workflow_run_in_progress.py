@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookWorkflowRunInProgress
+from githubkit_schemas.latest.models import WebhookWorkflowRunInProgress
 
 from ._base import Event
 

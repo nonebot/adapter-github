@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPageBuild
+from githubkit_schemas.latest.models import WebhookPageBuild
 
 from ._base import Event
 

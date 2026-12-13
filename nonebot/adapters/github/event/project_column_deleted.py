@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectColumnDeleted
+from githubkit_schemas.latest.models import WebhookProjectColumnDeleted
 
 from ._base import Event
 

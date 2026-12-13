@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestSynchronize
+from githubkit_schemas.latest.models import WebhookPullRequestSynchronize
 
 from ._base import Event
 

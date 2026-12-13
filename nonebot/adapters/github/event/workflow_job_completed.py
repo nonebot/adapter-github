@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookWorkflowJobCompleted
+from githubkit_schemas.latest.models import WebhookWorkflowJobCompleted
 
 from ._base import Event
 

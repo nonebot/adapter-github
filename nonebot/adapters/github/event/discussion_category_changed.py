@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDiscussionCategoryChanged
+from githubkit_schemas.latest.models import WebhookDiscussionCategoryChanged
 
 from ._base import Event
 

@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDiscussionLocked
+from githubkit_schemas.latest.models import WebhookDiscussionLocked
 
 from ._base import Event
 

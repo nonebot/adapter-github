@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookCodeScanningAlertReopened
+from githubkit_schemas.latest.models import WebhookCodeScanningAlertReopened
 
 from ._base import Event
 

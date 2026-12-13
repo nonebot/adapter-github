@@ -7,7 +7,7 @@ from typing import Union, cast
 from typing_extensions import get_args, get_origin
 
 from githubkit import GitHubModel
-from githubkit.versions.latest.webhooks import webhook_action_types
+from githubkit_schemas.latest.webhooks import webhook_action_types
 from jinja2 import Environment, PackageLoader
 
 MESSAGE_EVENTS = {

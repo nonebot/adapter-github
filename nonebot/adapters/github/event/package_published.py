@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPackagePublished
+from githubkit_schemas.latest.models import WebhookPackagePublished
 
 from ._base import Event
 

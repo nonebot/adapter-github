@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookOrganizationMemberInvited
+from githubkit_schemas.latest.models import WebhookOrganizationMemberInvited
 
 from ._base import Event
 

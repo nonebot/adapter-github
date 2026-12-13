@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecretScanningAlertLocationCreated
+from githubkit_schemas.latest.models import WebhookSecretScanningAlertLocationCreated
 
 from ._base import Event
 

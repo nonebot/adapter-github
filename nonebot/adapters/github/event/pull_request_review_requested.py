@@ -1,6 +1,6 @@
 from typing import Union
 
-from githubkit.versions.latest.models import (
+from githubkit_schemas.latest.models import (
     WebhookPullRequestReviewRequestedOneof0,
     WebhookPullRequestReviewRequestedOneof1,
 )

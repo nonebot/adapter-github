@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPersonalAccessTokenRequestApproved
+from githubkit_schemas.latest.models import WebhookPersonalAccessTokenRequestApproved
 
 from ._base import Event
 

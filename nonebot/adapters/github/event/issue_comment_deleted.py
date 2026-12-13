@@ -1,7 +1,7 @@
 from functools import cached_property
 from typing_extensions import override
 
-from githubkit.versions.latest.models import WebhookIssueCommentDeleted
+from githubkit_schemas.latest.models import WebhookIssueCommentDeleted
 
 from nonebot.compat import PYDANTIC_V2, ConfigDict
 

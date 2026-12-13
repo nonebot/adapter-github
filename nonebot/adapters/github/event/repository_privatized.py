@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRepositoryPrivatized
+from githubkit_schemas.latest.models import WebhookRepositoryPrivatized
 
 from ._base import Event
 

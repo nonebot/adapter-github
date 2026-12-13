@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectCardMoved
+from githubkit_schemas.latest.models import WebhookProjectCardMoved
 
 from ._base import Event
 

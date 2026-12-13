@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectColumnCreated
+from githubkit_schemas.latest.models import WebhookProjectColumnCreated
 
 from ._base import Event
 

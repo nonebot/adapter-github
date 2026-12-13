@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectCardDeleted
+from githubkit_schemas.latest.models import WebhookProjectCardDeleted
 
 from ._base import Event
 

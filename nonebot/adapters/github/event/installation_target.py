@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookInstallationTargetRenamed
+from githubkit_schemas.latest.models import WebhookInstallationTargetRenamed
 
 from ._base import Event
 

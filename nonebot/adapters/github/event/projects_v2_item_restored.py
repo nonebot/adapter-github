@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectsV2ItemRestored
+from githubkit_schemas.latest.models import WebhookProjectsV2ItemRestored
 
 from ._base import Event
 

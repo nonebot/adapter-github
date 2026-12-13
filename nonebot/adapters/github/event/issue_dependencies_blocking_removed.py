@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookIssueDependenciesBlockingRemoved
+from githubkit_schemas.latest.models import WebhookIssueDependenciesBlockingRemoved
 
 from ._base import Event
 

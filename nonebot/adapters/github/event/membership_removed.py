@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookMembershipRemoved
+from githubkit_schemas.latest.models import WebhookMembershipRemoved
 
 from ._base import Event
 

@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookMetaDeleted
+from githubkit_schemas.latest.models import WebhookMetaDeleted
 
 from ._base import Event
 

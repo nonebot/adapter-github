@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDiscussionLabeled
+from githubkit_schemas.latest.models import WebhookDiscussionLabeled
 
 from ._base import Event
 

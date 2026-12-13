@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookStarCreated
+from githubkit_schemas.latest.models import WebhookStarCreated
 
 from ._base import Event
 

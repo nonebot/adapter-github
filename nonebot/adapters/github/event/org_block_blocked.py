@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookOrgBlockBlocked
+from githubkit_schemas.latest.models import WebhookOrgBlockBlocked
 
 from ._base import Event
 

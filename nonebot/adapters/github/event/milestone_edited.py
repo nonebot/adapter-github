@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookMilestoneEdited
+from githubkit_schemas.latest.models import WebhookMilestoneEdited
 
 from ._base import Event
 

@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecurityAdvisoryWithdrawn
+from githubkit_schemas.latest.models import WebhookSecurityAdvisoryWithdrawn
 
 from ._base import Event
 

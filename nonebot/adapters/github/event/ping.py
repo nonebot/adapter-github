@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPing
+from githubkit_schemas.latest.models import WebhookPing
 
 from ._base import Event
 

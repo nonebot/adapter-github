@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPersonalAccessTokenRequestDenied
+from githubkit_schemas.latest.models import WebhookPersonalAccessTokenRequestDenied
 
 from ._base import Event
 

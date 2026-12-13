@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookMergeGroupChecksRequested
+from githubkit_schemas.latest.models import WebhookMergeGroupChecksRequested
 
 from ._base import Event
 

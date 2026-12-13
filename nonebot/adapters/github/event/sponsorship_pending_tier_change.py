@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSponsorshipPendingTierChange
+from githubkit_schemas.latest.models import WebhookSponsorshipPendingTierChange
 
 from ._base import Event
 

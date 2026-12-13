@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecurityAndAnalysis
+from githubkit_schemas.latest.models import WebhookSecurityAndAnalysis
 
 from ._base import Event
 

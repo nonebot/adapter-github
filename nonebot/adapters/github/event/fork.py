@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookFork
+from githubkit_schemas.latest.models import WebhookFork
 
 from ._base import Event
 

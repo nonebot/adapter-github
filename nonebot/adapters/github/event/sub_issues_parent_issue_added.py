@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSubIssuesParentIssueAdded
+from githubkit_schemas.latest.models import WebhookSubIssuesParentIssueAdded
 
 from ._base import Event
 

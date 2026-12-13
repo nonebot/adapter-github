@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecurityAdvisoryPublished
+from githubkit_schemas.latest.models import WebhookSecurityAdvisoryPublished
 
 from ._base import Event
 

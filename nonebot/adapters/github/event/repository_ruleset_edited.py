@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRepositoryRulesetEdited
+from githubkit_schemas.latest.models import WebhookRepositoryRulesetEdited
 
 from ._base import Event
 

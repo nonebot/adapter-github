@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestDemilestoned
+from githubkit_schemas.latest.models import WebhookPullRequestDemilestoned
 
 from ._base import Event
 

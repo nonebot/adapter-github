@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRepositoryPublicized
+from githubkit_schemas.latest.models import WebhookRepositoryPublicized
 
 from ._base import Event
 

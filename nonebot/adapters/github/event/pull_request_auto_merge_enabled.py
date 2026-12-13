@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestAutoMergeEnabled
+from githubkit_schemas.latest.models import WebhookPullRequestAutoMergeEnabled
 
 from ._base import Event
 
