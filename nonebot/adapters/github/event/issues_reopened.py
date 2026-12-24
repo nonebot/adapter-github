@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookIssuesReopened
+from githubkit_schemas.latest.models import WebhookIssuesReopened
 
 from ._base import Event
 

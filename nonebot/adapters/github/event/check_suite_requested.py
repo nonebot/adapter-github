@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookCheckSuiteRequested
+from githubkit_schemas.latest.models import WebhookCheckSuiteRequested
 
 from ._base import Event
 

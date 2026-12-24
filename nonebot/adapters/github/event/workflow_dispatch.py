@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookWorkflowDispatch
+from githubkit_schemas.latest.models import WebhookWorkflowDispatch
 
 from ._base import Event
 

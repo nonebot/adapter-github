@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookInstallationDeleted
+from githubkit_schemas.latest.models import WebhookInstallationDeleted
 
 from ._base import Event
 

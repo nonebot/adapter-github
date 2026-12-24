@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRepositoryAdvisoryPublished
+from githubkit_schemas.latest.models import WebhookRepositoryAdvisoryPublished
 
 from ._base import Event
 

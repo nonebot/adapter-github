@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookInstallationNewPermissionsAccepted
+from githubkit_schemas.latest.models import WebhookInstallationNewPermissionsAccepted
 
 from ._base import Event
 

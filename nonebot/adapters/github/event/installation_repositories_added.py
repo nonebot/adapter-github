@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookInstallationRepositoriesAdded
+from githubkit_schemas.latest.models import WebhookInstallationRepositoriesAdded
 
 from ._base import Event
 

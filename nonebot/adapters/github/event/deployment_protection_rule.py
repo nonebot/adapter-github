@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDeploymentProtectionRuleRequested
+from githubkit_schemas.latest.models import WebhookDeploymentProtectionRuleRequested
 
 from ._base import Event
 

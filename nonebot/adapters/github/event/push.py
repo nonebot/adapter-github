@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPush
+from githubkit_schemas.latest.models import WebhookPush
 
 from ._base import Event
 

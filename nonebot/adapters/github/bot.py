@@ -31,8 +31,8 @@ from .message import Message, MessageSegment
 from .utils import APIContext, get_attr_or_item
 
 if TYPE_CHECKING:
-    from githubkit.versions.latest.types import AppPermissionsType
-    from githubkit.versions.rest import RestVersionSwitcher
+    from githubkit.versions import RestVersionSwitcher
+    from githubkit_schemas.latest.types import AppPermissionsType
 
     from .adapter import Adapter
 

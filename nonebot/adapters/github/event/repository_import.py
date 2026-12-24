@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRepositoryImport
+from githubkit_schemas.latest.models import WebhookRepositoryImport
 
 from ._base import Event
 

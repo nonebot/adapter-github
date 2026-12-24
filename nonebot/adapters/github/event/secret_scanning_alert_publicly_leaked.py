@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecretScanningAlertPubliclyLeaked
+from githubkit_schemas.latest.models import WebhookSecretScanningAlertPubliclyLeaked
 
 from ._base import Event
 

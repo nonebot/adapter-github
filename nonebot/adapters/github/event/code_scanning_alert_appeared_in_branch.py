@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookCodeScanningAlertAppearedInBranch
+from githubkit_schemas.latest.models import WebhookCodeScanningAlertAppearedInBranch
 
 from ._base import Event
 

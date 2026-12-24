@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSponsorshipEdited
+from githubkit_schemas.latest.models import WebhookSponsorshipEdited
 
 from ._base import Event
 

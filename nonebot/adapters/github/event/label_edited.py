@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookLabelEdited
+from githubkit_schemas.latest.models import WebhookLabelEdited
 
 from ._base import Event
 

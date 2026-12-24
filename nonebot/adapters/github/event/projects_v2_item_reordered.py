@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectsV2ItemReordered
+from githubkit_schemas.latest.models import WebhookProjectsV2ItemReordered
 
 from ._base import Event
 

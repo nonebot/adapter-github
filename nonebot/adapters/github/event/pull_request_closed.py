@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestClosed
+from githubkit_schemas.latest.models import WebhookPullRequestClosed
 
 from ._base import Event
 

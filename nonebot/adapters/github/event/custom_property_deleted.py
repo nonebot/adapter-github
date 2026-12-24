@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookCustomPropertyDeleted
+from githubkit_schemas.latest.models import WebhookCustomPropertyDeleted
 
 from ._base import Event
 

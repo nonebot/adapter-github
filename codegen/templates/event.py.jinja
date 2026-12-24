@@ -4,7 +4,7 @@ from typing_extensions import override
 
 from nonebot.compat import PYDANTIC_V2, ConfigDict
 {% for model in action.payload_types %}
-from githubkit.versions.latest.models import {{ model }}
+from githubkit_schemas.latest.models import {{ model }}
 {% endfor %}
 
 from ..message import Message

@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectsV2StatusUpdateCreated
+from githubkit_schemas.latest.models import WebhookProjectsV2StatusUpdateCreated
 
 from ._base import Event
 

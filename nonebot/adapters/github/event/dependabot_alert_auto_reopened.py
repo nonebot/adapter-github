@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDependabotAlertAutoReopened
+from githubkit_schemas.latest.models import WebhookDependabotAlertAutoReopened
 
 from ._base import Event
 

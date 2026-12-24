@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecretScanningScanCompleted
+from githubkit_schemas.latest.models import WebhookSecretScanningScanCompleted
 
 from ._base import Event
 

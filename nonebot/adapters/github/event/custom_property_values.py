@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookCustomPropertyValuesUpdated
+from githubkit_schemas.latest.models import WebhookCustomPropertyValuesUpdated
 
 from ._base import Event
 

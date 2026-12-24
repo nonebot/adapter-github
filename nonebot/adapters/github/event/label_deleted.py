@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookLabelDeleted
+from githubkit_schemas.latest.models import WebhookLabelDeleted
 
 from ._base import Event
 

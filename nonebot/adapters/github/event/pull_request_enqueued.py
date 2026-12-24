@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestEnqueued
+from githubkit_schemas.latest.models import WebhookPullRequestEnqueued
 
 from ._base import Event
 

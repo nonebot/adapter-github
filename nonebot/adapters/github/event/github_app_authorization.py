@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookGithubAppAuthorizationRevoked
+from githubkit_schemas.latest.models import WebhookGithubAppAuthorizationRevoked
 
 from ._base import Event
 

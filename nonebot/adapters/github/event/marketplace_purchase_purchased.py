@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookMarketplacePurchasePurchased
+from githubkit_schemas.latest.models import WebhookMarketplacePurchasePurchased
 
 from ._base import Event
 

@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookMergeGroupDestroyed
+from githubkit_schemas.latest.models import WebhookMergeGroupDestroyed
 
 from ._base import Event
 

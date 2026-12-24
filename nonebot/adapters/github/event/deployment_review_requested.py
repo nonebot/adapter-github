@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDeploymentReviewRequested
+from githubkit_schemas.latest.models import WebhookDeploymentReviewRequested
 
 from ._base import Event
 

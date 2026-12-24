@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecretScanningAlertValidated
+from githubkit_schemas.latest.models import WebhookSecretScanningAlertValidated
 
 from ._base import Event
 

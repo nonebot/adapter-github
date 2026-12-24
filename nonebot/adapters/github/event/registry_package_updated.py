@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRegistryPackageUpdated
+from githubkit_schemas.latest.models import WebhookRegistryPackageUpdated
 
 from ._base import Event
 

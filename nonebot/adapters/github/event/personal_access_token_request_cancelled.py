@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPersonalAccessTokenRequestCancelled
+from githubkit_schemas.latest.models import WebhookPersonalAccessTokenRequestCancelled
 
 from ._base import Event
 

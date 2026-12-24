@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookSecretScanningAlertUnassigned
+from githubkit_schemas.latest.models import WebhookSecretScanningAlertUnassigned
 
 from ._base import Event
 

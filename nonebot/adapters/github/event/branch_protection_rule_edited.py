@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookBranchProtectionRuleEdited
+from githubkit_schemas.latest.models import WebhookBranchProtectionRuleEdited
 
 from ._base import Event
 

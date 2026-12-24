@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookTeamDeleted
+from githubkit_schemas.latest.models import WebhookTeamDeleted
 
 from ._base import Event
 

@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookProjectsV2StatusUpdateDeleted
+from githubkit_schemas.latest.models import WebhookProjectsV2StatusUpdateDeleted
 
 from ._base import Event
 

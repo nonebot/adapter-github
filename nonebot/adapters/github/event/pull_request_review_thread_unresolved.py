@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestReviewThreadUnresolved
+from githubkit_schemas.latest.models import WebhookPullRequestReviewThreadUnresolved
 
 from ._base import Event
 

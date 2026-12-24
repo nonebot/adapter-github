@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookDeployKeyDeleted
+from githubkit_schemas.latest.models import WebhookDeployKeyDeleted
 
 from ._base import Event
 

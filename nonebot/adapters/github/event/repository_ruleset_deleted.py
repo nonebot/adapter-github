@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookRepositoryRulesetDeleted
+from githubkit_schemas.latest.models import WebhookRepositoryRulesetDeleted
 
 from ._base import Event
 

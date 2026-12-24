@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import (
+from githubkit_schemas.latest.models import (
     WebhookMarketplacePurchasePendingChangeCancelled,
 )
 

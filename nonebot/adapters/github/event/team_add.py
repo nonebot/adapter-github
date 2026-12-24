@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookTeamAdd
+from githubkit_schemas.latest.models import WebhookTeamAdd
 
 from ._base import Event
 

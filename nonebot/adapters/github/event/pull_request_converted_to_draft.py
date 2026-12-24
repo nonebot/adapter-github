@@ -1,4 +1,4 @@
-from githubkit.versions.latest.models import WebhookPullRequestConvertedToDraft
+from githubkit_schemas.latest.models import WebhookPullRequestConvertedToDraft
 
 from ._base import Event
 
